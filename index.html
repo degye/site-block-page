@@ -4,24 +4,29 @@
   <meta charset="UTF-8">
   <title>Remember Your Priority!</title>
   <style>
-    body {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
+    /* Make the page full screen without scroll */
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden; /* prevents scrolling */
       background-color: #000;
       color: #fff;
       font-family: Arial, sans-serif;
-      text-align: center;
-      flex-direction: column;
-      padding: 20px;
     }
+
+    body {
+      padding: 50px 20px 0 20px; /* top margin and side padding */
+    }
+
     h1 {
       font-size: 3em;
       margin-bottom: 20px;
     }
+
     h3 {
       font-size: 2em;
+      line-height: 1.5;
     }
   </style>
 </head>
